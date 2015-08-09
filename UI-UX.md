@@ -8,8 +8,7 @@
 
 * /locations/?/show:
   - add overall rating to user review
-  - "add your review", either hide if not logged in or prompt to create an account
-  -  
+  - "add your review", either hide if not logged in or prompt to create an account 
 
 * /locations/?/reviews/new
   - nothing
