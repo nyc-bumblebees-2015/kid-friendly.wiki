@@ -4,3 +4,4 @@
   * view overall stats of establishments and reviews
   * ability to delete locations, reviews, users
 * forgotten password emails
+* flash notifications and errors
