@@ -17,3 +17,5 @@
   - nothing
 
 * alerts links loading location slowly
+
+* user gravatar
