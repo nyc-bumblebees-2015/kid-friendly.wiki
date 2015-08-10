@@ -19,3 +19,10 @@
 * alerts links loading location slowly
 
 * user gravatar
+
+
+##Design stuff
+* https://www.google.com/design/
+* http://nextdoor.com
+* http://www.getmdl.io/
+* http://allthefreestock.com/
