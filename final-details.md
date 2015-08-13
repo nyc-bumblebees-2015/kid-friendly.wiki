@@ -1,3 +1,4 @@
+* increase font sizes, especially body
 * verbiage on front page - all
 * style homepage with buttons showing up on footer on mobile screen - brit
   * restyle location results from amenity searches - brit - fin
