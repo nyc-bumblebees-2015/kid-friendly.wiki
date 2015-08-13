@@ -1,6 +1,6 @@
 * increase font sizes, especially body
 * verbiage on front page - all
-* style homepage with buttons showing up on footer on mobile screen - brit
+* ~~style homepage with buttons showing up on footer on mobile screen - brit wont do fin~~
   * ~~restyle location results from amenity searches - brit - fin~~
 * ~~style location submission page - brit~~
 * ~~add js class to buttons on bottom of page so they work - vic - fin~~
