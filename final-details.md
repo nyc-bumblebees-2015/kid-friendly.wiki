@@ -1,7 +1,7 @@
 * verbiage on front page - all
 * style homepage with buttons showing up on footer on mobile screen - brit
   * restyle location results from amenity searches - brit - fin
-* style location submission page - brit
+* ~~style location submission page - brit~~
 * add js class to buttons on bottom of page so they work - vic - fin
 * ~~locations/new page need to be put into the mdl grid - brit~~
 * locations/show page order reviews by most recent - brit
